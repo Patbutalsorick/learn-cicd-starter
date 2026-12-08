@@ -1,4 +1,4 @@
-![CI Workflow](https://github.com/Patbutalsorick/learn-cicd-starter/actions/workflows/ci.yaml/badge.svg)
+![CI Workflow](https://github.com/Patbutalsorick/learn-cicd-starter/actions/workflows/ci.yml/badge.svg)
 
 # learn-cicd-starter (Notely)
 
